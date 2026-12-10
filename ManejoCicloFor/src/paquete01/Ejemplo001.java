@@ -21,7 +21,9 @@ public class Ejemplo001 {
             cadenaFinal = String.format("%s%d", 
                     cadenaFinal,i);
         }
-        
+        /*
+         por que la condicion no se cumple
+        */
         for (int i = 1; i < 11; i++) {
             cadenaFinal = String.format("%s%d", 
                     cadenaFinal,i);
