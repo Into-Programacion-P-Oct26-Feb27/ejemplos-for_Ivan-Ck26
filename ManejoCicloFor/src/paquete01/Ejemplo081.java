@@ -9,5 +9,14 @@ package paquete01;
  * @author ASUS
  */
 public class Ejemplo081 {
-    
+      public static void main(String[] args) {
+          
+          for (int i = 1; i <= 5; i++){
+               System.out.println();
+          }
+          System.out.println("Fin");
+      }
 }
+/*
+El printnl hace un salto de linea
+*/
